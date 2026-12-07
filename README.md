@@ -218,10 +218,3 @@ This project was developed as part of undergraduate research at the **German Uni
 
 The project contributes to understanding how different deep learning architectures learn meaningful representations and how their performance varies under heterogeneous data distributions.
 
-## 🙏 Acknowledgments
-
-Special thanks to the academic supervisors and research mentors at the German University in Cairo for their guidance, support, and valuable feedback throughout this research.
-
----
-
-⭐ If you find this project useful, consider starring the repository.
